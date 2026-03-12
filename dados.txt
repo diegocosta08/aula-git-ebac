@@ -1,12 +1,12 @@
 Dados do aluno
 
--Primeiro Nome:
--Profissão:
--Cidade:
--O que faz nas horas vaga:
--Feedback sobre o curso Qualidade de Software:
--Feedback sobre a plataforma de estudo da EBAC:
-
+-Primeiro Nome: Diego Costa
+-Profissão: Analista de Suporte Jr
+-Cidade: Mauá-SP
+-O que faz nas horas vaga: Estudo programação, teste de software e tecnologia 
+-Feedback sobre o curso Qualidade de Software: O curso tem uma didática clara e ajuda a entender os conceitos de teste de software na prática
+-Feedback sobre a plataforma de estudo da EBAC: A plataforma é organizada e facilita o acompanhamento das aulas e atividades
+ 
 Obrigado!!!
 
 
